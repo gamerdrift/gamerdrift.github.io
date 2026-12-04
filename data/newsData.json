@@ -1,5 +1,45 @@
 [
   {
+    "id": "feed-1043807553-3000",
+    "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+    "category": "Technology News",
+    "date": "2026-12-04",
+    "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up....",
+    "content": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-129232746-6000",
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "category": "Technology News",
+    "date": "2026-12-04",
+    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public....",
+    "content": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-594902907-2000",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "category": "Technology News",
+    "date": "2026-12-04",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive....",
+    "content": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1706504663-2000",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "category": "Technology News",
+    "date": "2026-12-04",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution....",
+    "content": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
     "id": "feed-616082785-8000",
     "title": "With Steam Skipping February&#8217;s Next Fest, Here Are The Many Alternatives Popping Up",
     "category": "Gaming News",
@@ -70,6 +110,16 @@
     "readTime": "2 min read"
   },
   {
+    "id": "feed-1745139449-6000",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "category": "Technology News",
+    "date": "2026-12-03",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation....",
+    "content": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
     "id": "feed-1798459221-2000",
     "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
     "category": "Technology News",
@@ -96,56 +146,6 @@
     "date": "2026-12-03",
     "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies....",
     "content": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-932309762-1000",
-    "title": "Tesla and SpaceX aren&#8217;t merging yet. &#8216;We cannot guarantee that we will.&#8217;",
-    "category": "Technology News",
-    "date": "2026-12-03",
-    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said....",
-    "content": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1185834102-8000",
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "category": "Technology News",
-    "date": "2026-12-03",
-    "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion....",
-    "content": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-376679185-5000",
-    "title": "The most important indicator in AI hasn&#8217;t turned red yet",
-    "category": "Technology News",
-    "date": "2026-12-03",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia....",
-    "content": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-908794867-1000",
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "category": "Technology News",
-    "date": "2026-12-03",
-    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them....",
-    "content": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1078528166-1000",
-    "title": "YouTube TV&#8217;s base plan price is increasing by $7",
-    "category": "Technology News",
-    "date": "2026-12-03",
-    "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99....",
-    "content": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.... Full operational briefs are logged on direct transceiver channels.",
     "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
     "readTime": "2 min read"
   }
