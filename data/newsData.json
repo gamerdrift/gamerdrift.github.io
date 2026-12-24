@@ -1,5 +1,65 @@
 [
   {
+    "id": "feed-1889864940-8000",
+    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X....",
+    "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1244251909-1000",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards...",
+    "content": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1229823832-0000",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f...",
+    "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-2141201354-0000",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them....",
+    "content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-2071438682-9000",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses....",
+    "content": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1965282837-2000",
+    "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+    "category": "Technology News",
+    "date": "2026-12-23",
+    "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro....",
+    "content": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
     "id": "feed-2113240412-0000",
     "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
     "category": "Gaming News",
@@ -10,8 +70,8 @@
     "readTime": "2 min read"
   },
   {
-    "id": "feed-1928613400-0000",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "id": "feed-605467132-0000",
+    "title": "Friend’s AI pendant now does errands �� for a whopping $999 a month",
     "category": "Technology News",
     "date": "2026-12-22",
     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model....",
@@ -87,66 +147,6 @@
     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption....",
     "content": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.... Full operational briefs are logged on direct transceiver channels.",
     "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1300066578-8000",
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "category": "Technology News",
-    "date": "2026-12-22",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut....",
-    "content": "Meta’s Muse faces an antitrust challenge in India just days after its debut.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1771016268-0000",
-    "title": "BioShock Creator Was Asked About Things He&#8217;d Fix In Remake, But He&#8217;s Not Very Involved",
-    "category": "Gaming News",
-    "date": "2026-12-21",
-    "summary": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said ...",
-    "content": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said ... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1877777127-1000",
-    "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-    "category": "Gaming News",
-    "date": "2026-12-21",
-    "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mec...",
-    "content": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mec... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-962803183-6000",
-    "title": "Microsoft Getting Rid Of Dishonored Studio Didn&#8217;t Surprise BioShock Creator",
-    "category": "Gaming News",
-    "date": "2026-12-21",
-    "summary": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best kno...",
-    "content": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best kno... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1869285679-7000",
-    "title": "Lady Gaga Won&#8217;t Sing In The Witcher 4, But You&#8217;ll Be Impressed By Her Presence, Director Says",
-    "category": "Gaming News",
-    "date": "2026-12-21",
-    "summary": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as t...",
-    "content": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as t... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-709039086-6000",
-    "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-    "category": "Gaming News",
-    "date": "2026-12-21",
-    "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of Pl...",
-    "content": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of Pl... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300",
     "readTime": "2 min read"
   }
 ]
