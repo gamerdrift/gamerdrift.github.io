@@ -1,5 +1,85 @@
 [
   {
+    "id": "feed-121233691-0000",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"...",
+    "content": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1586743390-0000",
+    "title": "Tired of doomscrolling? Try these apps instead",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive....",
+    "content": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1062535405-7000",
+    "title": "Elizabeth Holmes has a new legal team",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel....",
+    "content": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-512308884-2000",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety....",
+    "content": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1853808598-9000",
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"...",
+    "content": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1340119912-0000",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region....",
+    "content": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-371351112-0000",
+    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what make...",
+    "content": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what make... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
+    "id": "feed-1145541426-0000",
+    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "category": "Technology News",
+    "date": "2026-12-27",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special....",
+    "content": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.... Full operational briefs are logged on direct transceiver channels.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    "readTime": "2 min read"
+  },
+  {
     "id": "feed-306051100-2000",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "category": "Technology News",
@@ -66,86 +146,6 @@
     "date": "2026-12-25",
     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond....",
     "content": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-901870798-2000",
-    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital....",
-    "content": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-652397726-2000",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot....",
-    "content": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-922416730-8000",
-    "title": "Why tech made us feel insane this year",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
-    "content": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-2077967204-7000",
-    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms....",
-    "content": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-92726380-0000",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things....",
-    "content": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-285040328-6000",
-    "title": "Dutch court bans sale of Meta &#8216;pervert glasses,&#8217; citing public privacy risks",
-    "category": "Technology News",
-    "date": "2026-12-24",
-    "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings....",
-    "content": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1889864940-8000",
-    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-    "category": "Technology News",
-    "date": "2026-12-23",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X....",
-    "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.... Full operational briefs are logged on direct transceiver channels.",
-    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
-    "readTime": "2 min read"
-  },
-  {
-    "id": "feed-1244251909-1000",
-    "title": "Tesla delivers its first Cybercab to a private customer",
-    "category": "Technology News",
-    "date": "2026-12-23",
-    "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standard...",
-    "content": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standard... Full operational briefs are logged on direct transceiver channels.",
     "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
     "readTime": "2 min read"
   }
